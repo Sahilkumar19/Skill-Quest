@@ -5,7 +5,7 @@ langchain
 langchain-core
 langchain-openai
 pyyaml>=6.0.3
-langgraph>=1.2.24
+langgraph>=1.2.25
 streamlit==1.68.0
-langgraph>=1.2.24
+langgraph>=1.2.25
 streamlit==1.68.0
