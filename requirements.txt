@@ -4,7 +4,7 @@ pysqlite3-binary
 langchain
 langchain-core
 langchain-openai
-pyyaml>=6.0.4
+pyyaml>=6.0.5
 langgraph>=1.3.2
 streamlit==1.68.0
 langgraph>=1.3.2
